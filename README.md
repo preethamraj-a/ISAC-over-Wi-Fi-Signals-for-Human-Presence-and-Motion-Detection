@@ -14,7 +14,7 @@ Although an existing OFDM transmitter block provided built-in synchronisation, e
 
 ## Hardware and Experimental Setup
 
-The experimental setup used an NI USRP-2910 software-defined radio (SDR). Other tools included Keysight SystemVue for studying multipath propagation using an actual Wi-Fi 5 OFDM signal, GNU Radio for designing the flowgraphs, RF signal analysers and generators, and horn and whip antennas for measurements.
+The experimental setup used an NI USRP-B210 software-defined radio (SDR). Other tools included Keysight SystemVue for studying multipath propagation using an actual Wi-Fi 5 GHz OFDM signal, GNU Radio for designing the flowgraphs, RF signal analysers and generators, and horn and whip antennas for measurements.
 
 An anechoic chamber was also used during the initial phase of the project to investigate Doppler-related effects and multipath propagation under controlled conditions.
 
